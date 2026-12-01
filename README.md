@@ -13,6 +13,7 @@
 | Member 4 | Database / QA |
 
 Team Motto: life is short
+Team Motto: "Control, Alt, Delete"
 
 ## Prerequisites
 
