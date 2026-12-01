@@ -6,7 +6,12 @@ const studentForm = document.getElementById("student-form");
 
 // Add a new student.
 async function addStudent(student) {
+    const saveButton = document.getElementById("save-btn");
+
     try {
+        saveButton.disabled = true;
+        saveButton.textContent = "Saving...";
+
         const result = await apiRequest("create.php", "POST", student);
 
         if (result.success) {
@@ -23,6 +28,9 @@ async function addStudent(student) {
     } catch (error) {
         console.error("Error adding student:", error);
         alert("Unable to add student. Please try again.");
+    } finally {
+        saveButton.disabled = false;
+        saveButton.textContent = "Add Student";
     }
 }
 
