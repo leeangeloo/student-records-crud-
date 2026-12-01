@@ -12,6 +12,8 @@
 | Member 3 | Frontend Developer |
 | Member 4 | Database / QA |
 
+Team Motto: TBD
+
 ## Prerequisites
 
 - [Docker](https://docs.docker.com/get-docker/) and Docker Compose
