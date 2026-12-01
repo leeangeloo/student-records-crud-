@@ -12,7 +12,7 @@
 | Member 3 | Frontend Developer |
 | Member 4 | Database / QA |
 
-Team Motto: TBD
+Team Motto: life is short
 
 ## Prerequisites
 
