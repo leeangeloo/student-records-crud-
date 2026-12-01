@@ -12,7 +12,7 @@
 | Member 3 | Frontend Developer |
 | Member 4 | Database / QA |
 
-Team Motto: "Code fearlessly, innovate relentlessly."
+Team Motto: "Control, Alt, Delete"
 
 ## Prerequisites
 
